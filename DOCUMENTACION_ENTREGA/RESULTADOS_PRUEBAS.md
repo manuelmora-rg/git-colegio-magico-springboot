@@ -68,4 +68,8 @@ Servidor detenido al finalizar la prueba (`SERVER_STOPPED: OK`).
 
 ## 5. Estado de GitHub Actions
 
-**PENDIENTE.** No se ha realizado `git push`; por tanto el workflow `.github/workflows/maven.yml` («El Tribunal Mágico») **no se ha ejecutado** sobre estos cambios. No se afirma que haya pasado.
+Push realizado a `origin/main` (Fork `manuelmora-rg/git-colegio-magico-springboot`), commit publicado `f651ea3` verificado en GitHub API.
+
+A la fecha de la comprobación, el workflow «El Tribunal Mágico (Validación de Hechizos Backend)» (`.github/workflows/maven.yml`) está `active`, los permisos de Actions están `enabled: true` (`allowed_actions: all`), pero `GET /repos/manuelmora-rg/git-colegio-magico-springboot/actions/runs` devuelve `total_count: 0` y la pestaña Actions muestra «There are no workflow runs yet.»
+
+**Estado real: SIN EJECUCIÓN REGISTRADA / PENDIENTE.** No se afirma que el workflow haya pasado ni que haya fallado: simplemente GitHub no ha generado ninguna ejecución hasta el momento de esta comprobación.

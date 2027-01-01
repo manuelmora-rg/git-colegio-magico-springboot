@@ -2,7 +2,7 @@
 
 Repositorio: `https://github.com/manuelmora-rg/git-colegio-magico-springboot` (Fork de `Jhonsebastianas/git-colegio-magico-springboot`)
 Carpeta local: copia del Fork en el escritorio del estudiante
-Rama: `main` · Estado: **cambios locales sin commitear ni pushear** (pendiente de autorización).
+Rama: `main` · Estado: **commits publicados en `origin/main` (Fork)**; Pull Request y correo aún pendientes de autorización.
 
 ## Archivos modificados (5)
 
@@ -33,12 +33,15 @@ Se revisaron los 5 archivos modificados buscando contraseñas, tokens o claves (
 - **No se añadió ninguna credencial, token ni dato privado.**
 - Única coincidencia: `spring.datasource.password=password` en `application.properties`, línea **preexistente** del repositorio original (H2 en memoria, valor de ejemplo no secreto); no fue introducida ni modificada.
 
-## Commits previstos (a ejecutar solo con autorización)
+## Commits publicados en `origin/main` (sin push forzado)
 
-1. `feat(reto-1): mapear HechizoEntity como entidad JPA de la tabla hechizos`
-2. `feat(reto-2): implementar HechizoDaoImpl con persist y consultas parametrizadas`
-3. `feat(reto-3): añadir validaciones de negocio y transaccionalidad en HechizoManagerImpl`
-4. `feat(reto-4): exponer endpoints REST de hechizos en HechizoService`
-5. `chore(config): activar el puerto 8080 para la API y Swagger UI`
+| Commit | Asunto |
+|---|---|
+| `9722e87` | `feat(reto-1): mapear HechizoEntity como entidad JPA de la tabla hechizos` |
+| `b7af7bb` | `feat(reto-2): implementar HechizoDaoImpl con persist y consultas parametrizadas` |
+| `2ab3539` | `feat(reto-3): anotar HechizoManagerImpl como servicio transaccional y validar reglas magicas` |
+| `78df688` | `feat(reto-4): exponer endpoints REST de hechizos en HechizoService` |
+| `f950743` | `chore(config): activar el puerto 8080 para la API y Swagger UI` |
+| `f651ea3` | `docs: anadir documentacion de entrega, instrucciones de ejecucion y resultados reales de pruebas` |
 
-Aún **no se han creado commits**; los cambios están en el árbol de trabajo local.
+`git push origin main` finalizó correctamente (`9a8ebd9..f651ea3 main -> main`); el commit remoto `f651ea3` fue confirmado mediante la API de GitHub. **No se creó Pull Request ni se envió correo** (requieren autorización explícita).

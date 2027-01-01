@@ -1,6 +1,6 @@
 # Documento de entrega y reflexiones — Colegio Mágico (Programación 2)
 
-> **Estado:** implementación local completada y verificada; **sin push ni Pull Request** (pendiente de autorización explícita).
+> **Estado:** implementación y pruebas completadas y verificadas; cambios publicados en `origin/main` (Fork); **Pull Request y correo pendientes de autorización explícita**.
 > Fecha: 2027-01-01. Repositorio original: `https://github.com/Jhonsebastianas/git-colegio-magico-springboot`
 > Fork: `https://github.com/manuelmora-rg/git-colegio-magico-springboot`
 
@@ -155,7 +155,7 @@ Los archivos `.txt` originales de Surefire de la ejecución final se conservan e
 - **9/9 pruebas JUnit originales en verde**, sin modificar ningún archivo de `src/test/`.
 - Aplicación arrancada correctamente; endpoints `POST` y `GET` de `/api/hechizos` y validaciones 400 comprobados con peticiones HTTP reales.
 - Diff limitado a 5 archivos de `src/main/` (4 clases de los retos + `application.properties`). Artefactos generados en `target/` restaurados para no incluirlos en el commit.
-- **GitHub Actions: PENDIENTE** — todavía no se ha hecho push, por lo que el workflow «El Tribunal Mágico» no se ha ejecutado sobre estos cambios.
+- **GitHub Actions: SIN EJECUCIÓN REGISTRADA / PENDIENTE** — el push a `origin/main` terminó correctamente (`f651ea3` confirmado en GitHub), pero a la fecha de comprobación `/actions/runs` devuelve `total_count: 0`: el workflow «El Tribunal Mágico» todavía no ha generado ejecuciones. No se afirma que haya pasado.
 
 ## 12. Problemas encontrados y soluciones
 
