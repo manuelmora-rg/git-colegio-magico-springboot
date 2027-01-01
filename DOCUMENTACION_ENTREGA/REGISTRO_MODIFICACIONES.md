@@ -29,7 +29,7 @@ Rama: `main` · Estado: **commits publicados en `origin/main` (Fork)**; Pull Req
 
 ## Comprobación de secretos e información privada
 
-Se revisaron los 5 archivos modificados buscando contraseñas, tokens o claves (`password`, `token`, `secret`, `api_key`, `ghp_`, `github_pat_`):
+Se revisaron los 5 archivos modificados buscando contraseñas, tokens o claves (palabras como `password`, `token`, `secret`, `api_key` y prefijos de tokens de GitHub):
 - **No se añadió ninguna credencial, token ni dato privado.**
 - Única coincidencia: `spring.datasource.password=password` en `application.properties`, línea **preexistente** del repositorio original (H2 en memoria, valor de ejemplo no secreto); no fue introducida ni modificada.
 
