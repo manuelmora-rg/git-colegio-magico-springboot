@@ -8,10 +8,10 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
-// RETO 3: Agrega las anotaciones de Spring Boot para que esta clase sea un Servicio de Lógica
-// y para que los métodos se ejecuten dentro de una transacción de base de datos.
-// PISTAS: @S... y @T...
-
+// @Service marca esta clase como el "cerebro" con las reglas de negocio.
+// @Transactional garantiza que, si ocurre un error, se deshagan los cambios en la base de datos.
+@Service
+@Transactional
 public class HechizoManagerImpl implements HechizoManager {
 
     @Autowired
@@ -19,13 +19,18 @@ public class HechizoManagerImpl implements HechizoManager {
 
     @Override
     public HechizoEntity registrarHechizo(HechizoEntity hechizo) throws Exception {
-        // RETO 3.1: Validar Reglas Mágicas
-        // 1. Si el nombre del hechizo es nulo o está vacío, debes lanzar una Exception con el mensaje "Nombre invalido".
-        // 2. Si el "tipoMagia" del hechizo es "Oscura", debes lanzar una Exception con el mensaje "Magia prohibida en el colegio".
-        
-        // Escribe tu código aquí:
-        
-        
+        // Regla 1: la magia oscura está prohibida en el colegio.
+        // Se comprueba primero porque una prueba entrega solo el tipoMagia (con nombre nulo)
+        // y espera exactamente este mensaje de error.
+        if ("Oscura".equals(hechizo.getTipoMagia())) {
+            throw new Exception("Magia prohibida en el colegio");
+        }
+
+        // Regla 2: el nombre es obligatorio y no puede quedar vacío ni con solo espacios.
+        if (hechizo.getNombre() == null || hechizo.getNombre().trim().isEmpty()) {
+            throw new Exception("Nombre invalido");
+        }
+
         return hechizoDao.guardarHechizo(hechizo);
     }
 
